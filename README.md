@@ -21,7 +21,7 @@ Without the plugin, copy [rules/since.mdc](rules/since.mdc) into `.cursor/rules/
 
 ## What's inside
 
-- **The server** at `https://api.since.dev/mcp`: 4 tools. `whats_changed` and `check_code` only read; `fix_code` opens fix pull requests, so Cursor asks before every call.
+- **The server** at `https://api.since.dev/mcp`: 5 tools. `whats_changed`, `check_code` and `list_watches` only read; `watch_code` saves a watch in your workspace and `fix_code` opens fix pull requests, so Cursor asks before those.
 - **Skills:** [`since-before-upgrading`](skills/since-before-upgrading/SKILL.md), [`since-model-retirements`](skills/since-model-retirements/SKILL.md), [`since-what-changed`](skills/since-what-changed/SKILL.md), [`since-ci-and-runtimes`](skills/since-ci-and-runtimes/SKILL.md). They tell the agent when to check: before upgrades, when code names a model, before writing against something it learned in training, and when editing CI or runtimes.
 - **A rule** ([rules/since.mdc](rules/since.mdc)) that attaches when a manifest, lockfile, Dockerfile, workflow or runtime version file is in context.
 
